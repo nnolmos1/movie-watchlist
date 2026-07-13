@@ -18,7 +18,7 @@ function searchMovies() {
 
             document.getElementById("no-data").classList.add("hidden")
             
-            data.Search.forEach(movie => {
+            data.Search.forEach((movie, index) => {
 
             //second fetch to get more details about the movie using its imdbID
             fetch(`https://www.omdbapi.com/?apikey=4b746870&i=${movie.imdbID}`)
@@ -27,6 +27,7 @@ function searchMovies() {
 
                     movieResults.innerHTML += `
                         <div class="movie-card">
+                          style="animation-delay: ${index * 0.1}s">
                             <img class="movie-poster"
                                 src="${movieDetails.Poster === 'N/A'
                                         ? './images/noposter.png'
