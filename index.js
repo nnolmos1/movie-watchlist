@@ -28,8 +28,11 @@ function searchMovies() {
                     movieResults.innerHTML += `
                         <div class="movie-card">
                             <img class="movie-poster"
-                                    src="${movieDetails.Poster}"
-                                    alt="${movieDetails.Title} poster">
+                                src="${movieDetails.Poster === 'N/A'
+                                        ? './images/noposter.png'
+                                        : movieDetails.Poster}"
+                                alt="${movieDetails.Title} poster"
+                                onerror="this.src='./images/noposter.png'">
 
                             <div class="movie-info">
 
@@ -52,7 +55,7 @@ function searchMovies() {
                                         ${movieDetails.Genre}
                                     </p>
 
-                                    <div>
+                                    <div id="watchlist-container">
                                         <img id="watchlist-btn"
                                                 src="./images/plus.svg"
                                                 alt="Add to watchlist button">

@@ -6,7 +6,7 @@ html, body {
 }
 
 .container {
-    margin: 0 auto;
+    margin: 2em auto;
     max-width: 550px;
     width: 90%;
     height: 100%;
@@ -67,6 +67,8 @@ header {
 }
 
 main {
+        box-sizing: border-box;
+
     background-color: #121212;
     width: 100%;
     min-height: 100vh;
@@ -121,6 +123,7 @@ main {
 .movie-poster{
     width: 100px;
     height: 147px;
+    object-fit: cover;
 }
 
 .movie-info h2,
@@ -131,7 +134,7 @@ main {
 .movie-info {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 16px;
 
 }
 
@@ -139,19 +142,38 @@ main {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 12x;
-    font-size: 0.75rem;
+    gap: 12px;
+    font-size: 0.85rem;
 }
 
 .movie-subheader {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
     align-items: center;
-    gap: 12px;
-    font-size: 1rem;
+    gap: 20px;
+    font-size: 0.85rem;
+}
+
+#watchlist-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
 }
 
 #movie-plot {
     color: #A5A5A5;
+    font-size: 0.85rem;
+
 }
+
+@media (min-width: 1024px) {
+    .container {
+        max-width: 800px;
+    }
+
+    .search-bar input {
+        width: 600px;
+    }
+}
+    
