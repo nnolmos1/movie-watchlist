@@ -26,8 +26,7 @@ function searchMovies() {
                 .then(movieDetails => {
 
                     movieResults.innerHTML += `
-                        <div class="movie-card"
-                          style="animation-delay: ${index * 0.1}s">
+                        <div class="movie-card">
                             <img class="movie-poster"
                                 src="${movieDetails.Poster === 'N/A'
                                         ? './images/noposter.png'
