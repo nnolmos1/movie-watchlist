@@ -44,6 +44,9 @@ nav {
     left: 50%;
     transform: translateX(-50%);
     display: flex;
+    width: 90%;
+    max-width: 455px;
+    box-sizing: border-box;
 }
 
 .search-bar input {
